@@ -1,0 +1,34 @@
+---
+title: "The Fox Jumps"
+date: 2026-12-22
+tags: ["demo", "formatting"]
+draft: false
+---
+
+## Heading 2
+
+The quick brown fox jumped over the lazy dog.
+
+### Heading 3
+
+**Bold text**, *italic text*, and ***bold italic*** all work. You can also ~~strike through~~ things.
+
+### Lists
+
+- First item
+- Second item
+  - Nested item
+  - Another nested item
+- Third item
+
+1. Numbered one
+2. Numbered two
+3. Numbered three
+
+### Code
+
+Inline code: `git push`
+
+```bash
+# A code block
+hugo server -D
