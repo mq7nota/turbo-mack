@@ -1,0 +1,4 @@
+baseURL = 'https://mackquigley.com/'
+locale = 'en-us'
+title = "MackQuigley"
+theme = "hugo-xmin"
