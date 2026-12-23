@@ -1,5 +1,5 @@
 ---
 title: Mack Quigley Report
 ---
-
-# Articles by a King James Bible Believer 
+# Mack Quigley Report
+Articles by a King James Bible Believer 

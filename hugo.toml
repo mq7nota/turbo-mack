@@ -1,4 +1,6 @@
 baseURL = 'https://mackquigley.com/'
 locale = 'en-us'
-title = "MackQuigley"
+title = "Mack Quigley"
 theme = "hugo-xmin"
+[params]
+  footer = "© [Mack Quigley](https://mackqiugley.com)"

@@ -1,1 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mack Quigley Report on MackQuigley</title><link>https://mackquigley.com/</link><description>Recent content in Mack Quigley Report on MackQuigley</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://mackquigley.com/index.xml" rel="self" type="application/rss+xml"/><item><title>First Post</title><link>https://mackquigley.com/posts/my-first-post/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://mackquigley.com/posts/my-first-post/</guid><description>&lt;h1 id="a-place-holder"&gt;A Place Holder&lt;/h1&gt;&#10;&lt;p&gt;Amazing articles are planned.&lt;/p&gt;&#10;&lt;h2 id="witty"&gt;Witty&lt;/h2&gt;&#10;&lt;p&gt;The quick brown fox jumped over the lazy dog.&lt;/p&gt;&#10;&lt;h3 id="insights"&gt;Insights&lt;/h3&gt;&#10;&lt;p&gt;Some &lt;strong&gt;Bold text&lt;/strong&gt;, &lt;em&gt;italic text&lt;/em&gt;, and &lt;em&gt;&lt;strong&gt;bold italic&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#10;&lt;p&gt;We will &lt;del&gt;strike through&lt;/del&gt; things.&lt;/p&gt;&#10;&lt;p&gt;end.&lt;/p&gt;</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mack Quigley Report on Mack Quigley</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content in Mack Quigley Report on Mack Quigley</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>First Post</title>
+				<link>http://localhost:1313/posts/my-first-post/</link>
+				<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/my-first-post/</guid>
+				<description>&lt;h2 id=&#34;amazing-articles-are-planned&#34;&gt;Amazing articles are planned.&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;&amp;quot; So I answered and spake to the angel that talked with me, saying, What are these, my lord? Then the angel that talked with me answered and said unto me, Knowest thou not what these be? And I said, No, my lord. Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying,&lt;/em&gt; &lt;em&gt;&lt;strong&gt;Not by might, nor by power, but by my spirit&lt;/strong&gt;&lt;/em&gt;, &lt;em&gt;saith the LORD of hosts. Who art thou, O great mountain? before Zerubbabel thou shalt become a plain: and he shall bring forth the headstone thereof with shoutings, crying, Grace, grace unto it. Moreover the word of the LORD came unto me, saying, The hands of Zerubbabel have laid the foundation of this house; his hands shall also finish it; and thou shalt know that the LORD of hosts hath sent me unto you. For who hath despised the day of small things? for they shall rejoice, and shall see the plummet in the hand of Zerubbabel with those seven; they are the eyes of the LORD, which run to and fro through the whole earth.&amp;quot;&lt;/em&gt; Zechariah 4:4-10&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
