@@ -3,4 +3,4 @@ locale = 'en-us'
 title = "Mack Quigley"
 theme = "hugo-xmin"
 [params]
-  footer = "© [Mack Quigley](https://mackqiugley.com)"
+  footer = "&copy; [Mack Quigley](https://mackqiugley.com) 2026 -- {Year}"

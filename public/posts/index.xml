@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 17:52:19 -0800</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>12242026</title>
+				<link>http://localhost:1313/posts/12242026/</link>
+				<pubDate>Wed, 23 Dec 2026 17:52:19 -0800</pubDate>
+				<guid>http://localhost:1313/posts/12242026/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>&#34;Replacement Theology&#34; is what the Bible is all about</title>
 				<link>http://localhost:1313/posts/12232026/</link>
