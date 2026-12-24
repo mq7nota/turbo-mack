@@ -7,7 +7,7 @@
 {{ .Content }}
 
 <ul>
-  {{ $pages := .Pages.ByDate }}
+  {{ $pages := .Pages.ByDate.Reverse }}
   {{ if .IsHome }}{{ $pages = .Site.RegularPages }}{{ end }}
   {{ range (where $pages "Section" "!=" "") }}
   <li>
