@@ -86,7 +86,6 @@ https://youtu.be/TdCRpdQ8PFU?t=583
 
 *No further replies have been received.* 
 
-
-
+By the way, he also is marketed as a "former Bishop" by his clickbaity friends. Gavin was never a Bishop of the Church of England. After he left the Anglican church he joined a very small U.S./Canadian denomination that styles itself "The Christian Episcopal Church" - and they awarded him the title "missionary bishop." This group is a tiny unrecognized religious association that exists outside of the Anglican communion. He has since left them and joined Romanism. 
 
 
