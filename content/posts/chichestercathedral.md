@@ -36,7 +36,6 @@ Such a view on prayer is undoubtedly an unsettling symptom of their profound spi
 ---
 
 
-
 ## Further research:
 
 - [Why they rock](https://jewinthecity.com/2021/05/why-do-orthodox-jews-rock-when-they-pray/)
@@ -44,4 +43,9 @@ Such a view on prayer is undoubtedly an unsettling symptom of their profound spi
 - [Swaying the body](https://www.jewishencyclopedia.com/articles/14146-swaying-the-body)
 - [Enhancing prayer](https://voices.sefaria.org/sheets/508962)
 - [Whole Lotta Shuckelin' Goin' On](https://www.torchweb.org/torah_detail.php?id=194)
+
+
+*" When he shall be judged, let him be condemned: and let his prayer become sin." Psalms 109:7
+*" He that turneth away his ear from hearing the law, even his prayer shall be abomination." Proverbs 28:9
+*" And when ye spread forth your hands, I will hide mine eyes from you: yea, when ye make many prayers, I will not hear: your hands are full of blood." Isaiah 1:15
 
