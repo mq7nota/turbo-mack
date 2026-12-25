@@ -49,7 +49,7 @@ Add image from static folder:
 
 to centre (if it doesn't auto-centre) 
 <p style="text-align:center;"><img src="/images/my-image.png" alt="My image"></p>
-recommend 768px of usable width or 1536px for high-DPI screens (will scale half)
+recommend 768px of usable width or 1536px for high-DPI screens (will scale half) 1152 = 1.5
 
 Add audio from static folder: Cloudflare Pages allows 25 MiB per file and unlimited bandwidth on the free plan, so keep under 25MB [if you outgrow storage you can move the audio to Cloudflare R2 (their object storage, same account, zero egress fees) and point the <source src> at the R2 bucket URL]
 <audio controls preload="none">
@@ -60,6 +60,15 @@ Add audio from static folder: Cloudflare Pages allows 25 MiB per file and unlimi
 
 links w/in blog
 Check out [my first post](/posts/my-first-post/)
+
+outside links
+You can search at [Google](https://www.google.com).
+or
+You can search at [Google](https://www.google.com "opens in new tab").
+
+tip for multiple uses, use definition: 
+You can search at [Google][1].
+[1]: https://www.google.com
 
 links home 
 [Back to home](/)
@@ -83,10 +92,11 @@ commands
 hugo --gc --minify 
 
 git add .
-git commit -m "Build site"
-git push origin main
+git commit -m "post"
+git push
 
-
+create blank post:
+hugo new posts/[name].md
 
 GitHub caps audio files at Git's standard limits: 100 MiB per file via push, with no separate audio allowance. ⁠
 

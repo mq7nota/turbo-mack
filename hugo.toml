@@ -4,3 +4,6 @@ title = "Mack Quigley"
 theme = "hugo-xmin"
 [params]
   footer = "&copy; [Mack Quigley](/) 2026 -- {Year}"
+  [markup.goldmark.renderer]
+  hardWraps = true
+  
