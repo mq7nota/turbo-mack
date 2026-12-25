@@ -1,6 +1,6 @@
 +++
 date = '2026-12-25T13:00:00-08:00'
-draft = true
+draft = false
 title = "Shocked Vicar learns obscene truth about Jewish 'Shuckling'"
 +++
 
