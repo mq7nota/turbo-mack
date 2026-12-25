@@ -2,29 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://mackquigley.com/</loc>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-25T13:00:00-08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-25T13:00:00-08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/chichestercathedral/</loc>
+    <lastmod>2026-12-25T13:00:00-08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/12252026-2/</loc>
+    <lastmod>2026-12-25T10:45:34-08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/12252026/</loc>
     <lastmod>2026-12-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://mackquigley.com/posts/</loc>
+    <loc>http://localhost:1313/posts/the-queens-chaplain/</loc>
     <lastmod>2026-12-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://mackquigley.com/posts/12252026/</loc>
-    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mackquigley.com/posts/the-queens-chaplain/</loc>
-    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://mackquigley.com/posts/12242026/</loc>
+    <loc>http://localhost:1313/posts/12242026/</loc>
     <lastmod>2026-12-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://mackquigley.com/posts/12232026/</loc>
+    <loc>http://localhost:1313/posts/12232026/</loc>
     <lastmod>2026-12-23T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://mackquigley.com/posts/my-first-post/</loc>
+    <loc>http://localhost:1313/posts/my-first-post/</loc>
     <lastmod>2026-12-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://mackquigley.com/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
   </url><url>
-    <loc>https://mackquigley.com/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
   </url>
 </urlset>
