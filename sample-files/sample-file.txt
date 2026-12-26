@@ -92,7 +92,7 @@ commands
 hugo --gc --minify 
 
 git add .
-git commit -m "post"
+git commit -m "edit"
 git push
 
 create blank post:
