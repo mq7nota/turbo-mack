@@ -1,7 +1,7 @@
 +++
 date = '2026-12-27T18:30:00-08:00'
 draft = false
-title = 'Migrants'
+title = 'Migrant Invasion of Europe and America'
 +++
 
 ### Prophecy interpretation. 
